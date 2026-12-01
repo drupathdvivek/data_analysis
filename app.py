@@ -6,12 +6,12 @@ import streamlit as st
 # ---------------------------------------------------------------
 # Settings
 # ---------------------------------------------------------------
-CURRENCY = "$"  # change to "₹", "€", etc. if you like
+CURRENCY = "$"  
 REQUIRED_COLUMNS = ["date", "product", "quantity", "revenue"]
 
 st.set_page_config(page_title="Sales & Revenue Dashboard", page_icon="📊", layout="wide")
 
-# A little styling to make the KPI cards look like cards
+
 st.markdown(
     """
     <style>
